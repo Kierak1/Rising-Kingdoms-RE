@@ -1,0 +1,6 @@
+# This repository publishes the markdown documentation only.
+# Everything else in the working tree (headers, tools, dumps) stays local.
+*
+!*/
+!*.md
+!.gitignore

@@ -1,0 +1,5 @@
+- [x] Create a robust hooking proxy to launch on start.
+- [x] Reverse engineer CVFSPhysicalFile VTable and create dummy struct.
+- [x] Test physical file replacement with simple hook targeting 0x6B2C50.
+- [x] Dump a log of all requested files during initialization.
+- [x] Verify that MainMenu.ini doesn't load through 0x6B2C50.
